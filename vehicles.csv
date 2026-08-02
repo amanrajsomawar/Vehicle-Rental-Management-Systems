@@ -1,0 +1,3 @@
+vehicle_id,type,brand,model,rate_per_day,is_rented
+mh04ng2015,Car,Toyota,Hilux,2000.0,False
+mh04ng2022,Car,Mahindra,XUV700,1500.0,False
